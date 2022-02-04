@@ -16,6 +16,7 @@ JVM은 이 메모리를 용도에 따라 여러 영역으로 나누어 관리한
    
 - 이러한 실행과정 속에서 JVM은 필요에 따라 Thread Synchronization과 GC(Garbage Collection)같은 관리작업을 수행한다.
 
+### - JVM 구조
 
 ![](https://i.esdrop.com/d/f/56XbZ38FPP/aboj9ybl1t.png)
 
